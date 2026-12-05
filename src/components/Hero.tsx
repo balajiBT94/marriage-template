@@ -109,7 +109,7 @@ export function Hero() {
             <div className="arch relative overflow-hidden">
               <img
                 src={asset("/images/hero.webp")}
-                alt="Botanical artwork in ivory, blush and sage, framing the invitation"
+                alt="Abinaya and Mukesh"
                 width={1200}
                 height={1500}
                 fetchPriority="high"
