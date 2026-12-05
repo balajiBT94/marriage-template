@@ -3,11 +3,17 @@
 Last updated: 5 December 2026
 Project: Abinaya & Mukesh digital wedding invitation
 Repository: https://github.com/balajivthi/marriage-template
-Pushed to `main`: 5 December 2026 (`167b923` initial commit)
+Pushed to `main`: 5 December 2026 (initial commit `167b923`; live deploy from
+`3367cbd`). Full handover brief: [`PROJECT-CONTEXT.md`](PROJECT-CONTEXT.md).
 
-This file is the handover note for the next working session. It records what is
-finished, what is intentionally placeholders, what could not be verified, and
-the order in which to tackle the rest.
+This file is the running checklist for the next working session. It records
+what is finished, what is intentionally placeholder, what could not be verified,
+and the order in which to tackle the rest.
+
+> **Start here for full context:** [`PROJECT-CONTEXT.md`](PROJECT-CONTEXT.md).
+> It contains the architecture, file map, commands, deployment mechanics,
+> decisions and a ready-to-paste prompt for resuming in a fresh chat. This file
+> stays focused on the open checklist.
 
 ---
 

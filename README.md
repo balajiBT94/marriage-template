@@ -16,8 +16,10 @@ and **no account or login for guests**.
 > Edit [`src/config/wedding.ts`](src/config/wedding.ts) before sending the link
 > to anyone. See [Make it yours](#make-it-yours).
 >
-> **Deployment status, limitations and the remaining checklist are tracked in
-> [`OPEN-ITEMS.md`](OPEN-ITEMS.md).**
+> **Resuming work?** Read [`PROJECT-CONTEXT.md`](PROJECT-CONTEXT.md) first — it
+> is the complete handover brief, including what is live, what is still fake,
+> and how to continue in a fresh chat. Deployment status, limitations and the
+> remaining checklist are tracked in [`OPEN-ITEMS.md`](OPEN-ITEMS.md).
 
 ---
 
