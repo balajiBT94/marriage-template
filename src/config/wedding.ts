@@ -111,7 +111,7 @@ export const wedding: WeddingConfig = {
         width: 1600,
         height: 1067,
         background: "#d9cfc3",
-        objectPosition: "35% center",
+        objectPosition: "60% center",
       },
       {
         src: "/images/gallery/engagement-03.webp",

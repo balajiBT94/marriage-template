@@ -115,7 +115,7 @@ export function Hero() {
                 fetchPriority="high"
                 decoding="async"
                 className="aspect-[4/5] w-full object-cover"
-                style={{ objectPosition: "35% center" }}
+                style={{ objectPosition: "60% center" }}
               />
               <div
                 aria-hidden="true"
@@ -127,9 +127,7 @@ export function Hero() {
               </div>
             </div>
           </div>
-          <p className="mt-5 text-center text-[0.58rem] uppercase tracking-[0.24em] text-muted/80">
-            {wedding.wedding.venue}
-          </p>
+
         </motion.div>
       </div>
 
