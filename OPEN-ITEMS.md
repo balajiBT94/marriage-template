@@ -20,8 +20,11 @@ the order in which to tackle the rest.
   server**: landing → sections → mobile menu → gallery lightbox → validation →
   successful RSVP → duplicate block → share/QR → intro cover → desktop anchors.
 - Keyboard focus traps for the intro and mobile menu pass.
+- **GitHub Pages is live:** https://balajivthi.github.io/marriage-template/
+  (deployed 5 December 2026, workflow run `47469702562`, commit `7ccec25`).
+- The deployed page serves the correct base path, canonical URL and OG image.
 - The project has **not** been tested against a real Google Apps Script
-  endpoint, and GitHub Pages has not been verified in a browser.
+  endpoint, so the live site is still in **demo RSVP mode**.
 - The couple is displayed as **Abinaya & Mukesh** only. Surnames were
   intentionally left out for now (see Decisions).
 
@@ -49,22 +52,28 @@ the order in which to tackle the rest.
 - [ ] Confirm the `TEST RSVP …` row exists in the Sheet, then delete it.
 - [ ] Submit one real response from a phone and confirm the Summary totals.
 
-### 2. GitHub Pages has not been verified
+### 2. GitHub Pages deployment — done, phone check pending
 
-- The repository is **private** as of the initial push. GitHub Pages for a
-  private repository requires a paid GitHub plan (Pro/Team/Enterprise). If the
-  account is on the free plan, either make this repository public or host the
-  build on another free static host. The source contains no secrets, so making
-  it public is safe; the RSVP endpoint is public by design anyway.
-- [ ] Confirm the repository visibility and GitHub plan allow Pages.
-- [ ] Enable **Settings → Pages → Source: GitHub Actions**.
-- [ ] Confirm the first **Deploy to GitHub Pages** workflow succeeds.
-- [ ] Open the deployed URL on a phone and repeat the manual checklist in
-      [`README.md`](README.md#manual-checklist-before-sharing).
-- [ ] Confirm the base path matches `/marriage-template/` (the workflow reads
-      it automatically from `actions/configure-pages`).
-- [ ] Check the deployed canonical/Open Graph URLs use the real Pages origin,
-      not `example.com`.
+Pages is enabled with **Source: GitHub Actions** and the repository is public.
+No folder needs to be selected: the workflow builds the site and uploads
+`dist/`.
+
+- Live URL: https://balajivthi.github.io/marriage-template/
+- Workflow: `.github/workflows/deploy.yml`, runs automatically on every push to
+  `main`, and can be started manually from **Actions → Deploy to GitHub Pages →
+  Run workflow**.
+- Note: the first two runs failed at `actions/configure-pages` with
+  `Get Pages site failed` because Pages was not enabled yet. Enabling Pages and
+  re-running fixed it. If Pages is ever disabled and re-enabled, just re-run the
+  workflow; this is not a code bug.
+- Remaining checks:
+  - [ ] Open the deployed URL on a phone and repeat the manual checklist in
+        [`README.md`](README.md#manual-checklist-before-sharing).
+  - [ ] Test the WhatsApp link preview (OG image may be cached; re-share or
+        append `?v=2` to bust the cache).
+  - [ ] Confirm the deployed canonical/Open Graph URLs use the real Pages
+        origin, not `example.com`. (Verified at deploy time.)
+  - [ ] Decide whether to keep `robots: index, follow` before sharing widely.
 
 ### 3. Real wedding content is still placeholder
 
