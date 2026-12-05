@@ -25,16 +25,16 @@ export const wedding: WeddingConfig = {
       "With warm hearts and great joy, we invite you to celebrate this special evening with us.",
     bride: {
       firstName: "Abinaya",
-      fullName: "Selvi.Abinaya",
+      fullName: "Abinaya",
       role: "bride",
-      parents: "Daughter of Thiru. V. Thirunavukkarasu & Tmt. Gomathi",
+      parents: "Daughter of V. Thirunavukkarasu & Gomathi",
       note: "",
     },
     groom: {
       firstName: "Mukesh",
-      fullName: "Thiru.Mukesh",
+      fullName: "Mukesh",
       role: "groom",
-      parents: "Son of Thiru. ChandraSekar & Tmt. Amutha",
+      parents: "Son of ChandraSekar & Amutha",
       note: "",
     },
   },
@@ -111,16 +111,7 @@ export const wedding: WeddingConfig = {
         width: 1600,
         height: 1067,
         background: "#d9cfc3",
-      },
-      {
-        src: "/images/gallery/engagement-02.webp",
-        srcSet: "/images/gallery/engagement-02-800.webp 800w, /images/gallery/engagement-02.webp 1600w",
-        alt: "Abinaya and Mukesh during their engagement celebration",
-        caption: "Moments to cherish",
-        orientation: "landscape",
-        width: 1600,
-        height: 1067,
-        background: "#d7cdc1",
+        objectPosition: "35% center",
       },
       {
         src: "/images/gallery/engagement-03.webp",
@@ -131,6 +122,16 @@ export const wedding: WeddingConfig = {
         width: 1600,
         height: 1067,
         background: "#d8cec2",
+      },
+      {
+        src: "/images/gallery/engagement-02.webp",
+        srcSet: "/images/gallery/engagement-02-800.webp 800w, /images/gallery/engagement-02.webp 1600w",
+        alt: "Abinaya and Mukesh during their engagement celebration",
+        caption: "Moments to cherish",
+        orientation: "landscape",
+        width: 1600,
+        height: 1067,
+        background: "#d7cdc1",
       },
     ],
   },
@@ -168,13 +169,13 @@ export const wedding: WeddingConfig = {
 
   share: {
     message:
-      "We warmly invite you to celebrate the reception of Selvi.Abinaya & Thiru.Mukesh on 12 March 2027 (Friday, 7:00 PM onwards) at Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru. Invitation: {url}",
+      "We warmly invite you to celebrate the reception of Abinaya & Mukesh on 12 March 2027 (Friday, 7:00 PM onwards) at Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru. Invitation: {url}",
   },
 
   seo: {
     title: "Abinaya & Mukesh — Reception Invitation · 12 March 2027",
     description:
-      "Selvi.Abinaya & Thiru.Mukesh invite you to their reception on 12 March 2027 at Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru.",
+      "Abinaya & Mukesh invite you to their reception on 12 March 2027 at Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru.",
     siteUrl: "",
     ogImage: "/images/og-image.jpg",
     themeColor: "#f8f3ea",

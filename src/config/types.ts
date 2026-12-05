@@ -66,6 +66,8 @@ export type GalleryPhoto = {
   srcSet?: string;
   /** Shown while the image loads. */
   background?: string;
+  /** Optional focal point for image cropping, e.g. "35% center". */
+  objectPosition?: string;
   /** Mark sample artwork so the UI can optionally flag it in development. */
   placeholder?: boolean;
 };

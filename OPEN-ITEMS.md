@@ -26,7 +26,7 @@ and the order in which to tackle the rest.
   (deploys automatically on push to `main` via GitHub Actions).
 - The project has **not** been tested against a real Google Apps Script
   endpoint, so RSVP is not live.
-- **This pass (reception-only update):** names updated to `Selvi.Abinaya` / `Thiru.Mukesh`; reception-only content (engagement/wedding/muhurtham removed); venue/location updated to Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru with Google Maps directions link; QR card now points to the venue location (and location link/copy added); contacts updated; intro now opens on tap or scroll (smooth transition). RSVP section is hidden/moved to open items.
+- **This pass (reception-only update):** names set to `Abinaya` / `Mukesh` (salutations removed); reception-only content (engagement/wedding/muhurtham removed); venue/location updated to Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru with Google Maps directions link; QR card now points to the venue location (and location link/copy added); contacts updated; intro now opens on tap or scroll (smooth transition). RSVP section is hidden/moved to open items.
 
 ---
 
@@ -78,7 +78,7 @@ No folder needs to be selected: the workflow builds the site and uploads
 ### 3. Real wedding content is partially updated (reception-only)
 
 Updated in this pass:
-- [x] Couple names/salutations: Selvi.Abinaya & Thiru.Mukesh.
+- [x] Couple names: Abinaya & Mukesh (salutations removed as requested).
 - [x] Reception-only invite (engagement/wedding/muhurtham removed).
 - [x] Reception date/time: Friday, 12 March 2027, 7:00 PM onwards (IST).
 - [x] Venue/address: Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Lingayana Palya, Jogupalya, Bengaluru, Karnataka 560008.

@@ -115,6 +115,7 @@ export function Hero() {
                 fetchPriority="high"
                 decoding="async"
                 className="aspect-[4/5] w-full object-cover"
+                style={{ objectPosition: "35% center" }}
               />
               <div
                 aria-hidden="true"

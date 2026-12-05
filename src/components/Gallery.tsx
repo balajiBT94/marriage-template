@@ -62,7 +62,7 @@ export function Gallery() {
                     loading="lazy"
                     decoding="async"
                     className="w-full object-cover transition-transform duration-[1.6s] ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-[1.035]"
-                    style={{ aspectRatio: `${photo.width} / ${photo.height}` }}
+                    style={{ aspectRatio: `${photo.width} / ${photo.height}`, objectPosition: photo.objectPosition }}
                   />
                   <span
                     aria-hidden="true"
