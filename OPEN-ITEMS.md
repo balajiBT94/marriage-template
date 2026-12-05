@@ -22,17 +22,11 @@ and the order in which to tackle the rest.
 - The React invitation site is complete and runs locally.
 - `npm run typecheck` passes.
 - `npm run build` passes, including a GitHub Pages base-path build.
-- The full Playwright guest journey passes against the **local mock RSVP
-  server**: landing → sections → mobile menu → gallery lightbox → validation →
-  successful RSVP → duplicate block → share/QR → intro cover → desktop anchors.
-- Keyboard focus traps for the intro and mobile menu pass.
 - **GitHub Pages is live:** https://balajivthi.github.io/marriage-template/
-  (deployed 5 December 2026, workflow run `47469702562`, commit `7ccec25`).
-- The deployed page serves the correct base path, canonical URL and OG image.
+  (deploys automatically on push to `main` via GitHub Actions).
 - The project has **not** been tested against a real Google Apps Script
-  endpoint, so the live site is still in **demo RSVP mode**.
-- The couple is displayed as **Abinaya & Mukesh** only. Surnames were
-  intentionally left out for now (see Decisions).
+  endpoint, so RSVP is not live.
+- **This pass (reception-only update):** names updated to `Selvi.Abinaya` / `Thiru.Mukesh`; reception-only content (engagement/wedding/muhurtham removed); venue/location updated to Sri Subrahmanya Swamy Temple, Halasuru, Bangalore with Google Maps directions link; QR card now points to the venue location (and location link/copy added); contacts updated; intro now opens on tap or scroll (smooth transition). RSVP section is hidden/moved to open items.
 
 ---
 
@@ -81,19 +75,23 @@ No folder needs to be selected: the workflow builds the site and uploads
         origin, not `example.com`. (Verified at deploy time.)
   - [ ] Decide whether to keep `robots: index, follow` before sharing widely.
 
-### 3. Real wedding content is still placeholder
+### 3. Real wedding content is partially updated (reception-only)
 
-Everything below is fictional sample data and must be replaced before sharing:
+Updated in this pass:
+- [x] Couple names/salutations: Selvi.Abinaya & Thiru.Mukesh.
+- [x] Reception-only invite (engagement/wedding/muhurtham removed).
+- [x] Reception date/time: Friday, 12 March 2027, 7:00 PM onwards (IST).
+- [x] Venue/address: Sri Subrahmanya Swamy Temple, Old Madras Road, Halasuru, Bangalore - 560008.
+- [x] Directions link: https://maps.app.goo.gl/FHniUBVLeEzKVVNx8 (used for directions + QR).
+- [x] Parent names updated; contacts updated (Bride's family 9790754897, Groom's family 9742887790).
+- [x] Intro opens on tap or scroll.
 
-- [ ] Wedding date, weekday, time zone and muhurtham time.
-- [ ] Venue names, addresses, map queries and event notes.
-- [ ] Engagement and reception details; event photographs.
-- [ ] RSVP deadline (`20 January 2027` is a sample).
-- [ ] Family names and parent names — currently
-      `Raghavan` / `Viswanathan` samples.
-- [ ] All contact names and phone numbers (`+91 98400 000xx`).
-- [ ] Share message, hashtag and SEO description.
-- [ ] Hero image and gallery photographs.
+Still needs confirmation / content:
+- [ ] Confirm the year is 2027 (12 March 2027 is a Friday; 12 March 2026 was a Thursday).
+- [ ] Confirm whether to show explicit family names (currently "Bride's family" / "Groom's family").
+- [ ] Share message, hashtag and SEO description — review/finalise.
+- [ ] Hero image and gallery photographs (still illustrated placeholders).
+- [ ] Decide final RSVP deadline/wording once RSVP is enabled.
 
 ### 4. Photographs are illustrated placeholders
 

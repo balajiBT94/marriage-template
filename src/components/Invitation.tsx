@@ -96,7 +96,7 @@ export function Invitation() {
                     </p>
                   </div>
                   <div className="sm:px-2">
-                    <p className="text-[0.55rem] uppercase tracking-[0.26em] text-goldink">Muhurtham</p>
+                    <p className="text-[0.55rem] uppercase tracking-[0.26em] text-goldink">Time</p>
                     <p className="mt-2 font-serif text-[1.15rem] leading-tight text-ink">
                       {wedding.wedding.timeLabel}
                       <br />
@@ -106,7 +106,7 @@ export function Invitation() {
                   <div className="sm:px-2">
                     <p className="text-[0.55rem] uppercase tracking-[0.26em] text-goldink">Where</p>
                     <p className="mt-2 font-serif text-[1.12rem] leading-tight text-ink">
-                      {wedding.wedding.venue.split(",")[0]}
+                      {wedding.wedding.venue}
                       <br />
                       <span className="text-[0.78rem] text-muted">{wedding.wedding.city}</span>
                     </p>

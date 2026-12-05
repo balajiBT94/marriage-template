@@ -28,12 +28,14 @@ export function IntroGate() {
   const openButton = useRef<HTMLButtonElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
   const timer = useRef<number | null>(null);
+  const openedRef = useRef(false);
 
   const dismiss = useCallback(
     (immediate = false) => {
-      if (!visible) return;
+      if (!visible || openedRef.current) return;
+      openedRef.current = true;
       setOpening(true);
-      const duration = immediate ? 120 : reduce ? 180 : 1150;
+      const duration = immediate ? 120 : reduce ? 180 : 900;
       timer.current = window.setTimeout(() => {
         setVisible(false);
         setOpening(false);
@@ -51,15 +53,38 @@ export function IntroGate() {
   useEffect(() => {
     if (!visible) return;
     const body = document.body;
-    const previous = body.style.overflow;
+    const previousOverflow = body.style.overflow;
+    const previousOverscroll = body.style.overscrollBehaviorY;
     body.style.overflow = "hidden";
+    body.style.overscrollBehaviorY = "contain";
     const focusTimer = window.setTimeout(() => openButton.current?.focus(), 300);
+
+    let touchStartY: number | null = null;
+    const onWheel = (event: WheelEvent) => {
+      if (event.deltaY > 6 || event.deltaY < -6) dismiss();
+    };
+    const onTouchStart = (event: TouchEvent) => {
+      touchStartY = event.touches[0]?.clientY ?? null;
+    };
+    const onTouchMove = (event: TouchEvent) => {
+      const y = event.touches[0]?.clientY;
+      if (touchStartY == null || y == null) return;
+      if (Math.abs(touchStartY - y) > 10) dismiss();
+    };
+
+    window.addEventListener("wheel", onWheel, { passive: true });
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchmove", onTouchMove, { passive: true });
     return () => {
-      body.style.overflow = previous;
+      body.style.overflow = previousOverflow;
+      body.style.overscrollBehaviorY = previousOverscroll;
       window.clearTimeout(focusTimer);
       if (timer.current) window.clearTimeout(timer.current);
+      window.removeEventListener("wheel", onWheel);
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchmove", onTouchMove);
     };
-  }, [visible]);
+  }, [dismiss, visible]);
 
   useEffect(() => {
     if (!visible) return;
@@ -127,8 +152,8 @@ export function IntroGate() {
 
           <motion.div
             className="relative z-10 flex h-full flex-col items-center justify-center px-6 py-16"
-            animate={opening ? { opacity: 0, scale: 0.985, y: -8 } : { opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: reduce ? 0.15 : 0.55, ease: [0.22, 1, 0.36, 1] }}
+            animate={opening ? { opacity: 0, scale: 0.985, y: -60 } : { opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: reduce ? 0.15 : 0.7, ease: [0.22, 1, 0.36, 1] }}
           >
             <div className="pointer-events-none absolute inset-x-4 inset-y-4 border border-gold/20 sm:inset-x-8 sm:inset-y-8" />
             <BotanicalCorner className="pointer-events-none absolute -left-4 top-0 h-56 w-40 text-gold/35 sm:left-6 sm:h-72 sm:w-52" />
@@ -143,7 +168,7 @@ export function IntroGate() {
               animate={{ opacity: opening ? 0 : 1, y: opening ? -4 : 0 }}
               transition={{ duration: 0.7, delay: 0.15 }}
             >
-              The wedding celebration of
+            The reception celebration of
             </motion.p>
 
             <motion.div
@@ -201,7 +226,7 @@ export function IntroGate() {
                 </span>
               </button>
               <p className="mt-4 text-[0.6rem] uppercase tracking-[0.28em] text-muted/85">
-                Tap to open the invitation
+                Tap or scroll to open
               </p>
             </motion.div>
 

@@ -44,6 +44,8 @@ export type WeddingEvent = {
   addressLines: string[];
   /** Used to build the Google Maps directions URL. Defaults to address + venue. */
   mapQuery?: string;
+  /** Optional direct map/directions URL (overrides generated directions link). */
+  mapUrl?: string;
   image?: string;
   imageAlt?: string;
   dressCode?: string;

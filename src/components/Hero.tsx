@@ -34,7 +34,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.1 }}
           >
             <span className="h-px w-7 bg-gold/60" aria-hidden="true" />
-            The wedding celebration of
+            The reception celebration of
             <span className="h-px w-7 bg-gold/60 lg:hidden" aria-hidden="true" />
           </motion.p>
 

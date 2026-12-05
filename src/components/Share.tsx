@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { wedding } from "../config/wedding";
+import { mapsDirectionsUrl } from "../lib/date";
 import {
   canNativeShare,
   copyInvitationLink,
@@ -10,7 +11,7 @@ import { asset, coupleNames, getInviteUrl, getInviteUrlDisplay } from "../lib/si
 import { Monogram } from "./Monogram";
 import { BotanicalCorner, Flourish } from "./Ornaments";
 import { Reveal } from "./Reveal";
-import { CheckIcon, CopyIcon, DownloadIcon, ShareIcon, WhatsAppIcon } from "./icons";
+import { ArrowUpRight, CheckIcon, CopyIcon, DownloadIcon, MapPin, ShareIcon, WhatsAppIcon } from "./icons";
 
 const QR_COLORS = { dark: "#332c26", light: "#fdfbf6" };
 
@@ -45,9 +46,12 @@ export function Share() {
   const [qr, setQr] = useState<string | null>(null);
   const [qrFailed, setQrFailed] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [copiedLocation, setCopiedLocation] = useState(false);
   const [nativeAvailable, setNativeAvailable] = useState(false);
   const inviteUrl = getInviteUrl();
   const inviteLabel = getInviteUrlDisplay();
+  const event = wedding.events[0];
+  const locationUrl = event ? mapsDirectionsUrl(event) : inviteUrl;
   const { first, second } = coupleNames();
 
   useEffect(() => {
@@ -56,7 +60,7 @@ export function Share() {
     import("qrcode")
       .then(async (module) => {
         const QRCode = module.default ?? module;
-        return QRCode.toDataURL(inviteUrl, {
+        return QRCode.toDataURL(locationUrl, {
           width: 560,
           margin: 1,
           errorCorrectionLevel: "M",
@@ -72,13 +76,31 @@ export function Share() {
     return () => {
       cancelled = true;
     };
-  }, [inviteUrl]);
+  }, [locationUrl]);
 
   const copy = async () => {
     const ok = await copyInvitationLink();
     if (!ok) return;
     setCopied(true);
     window.setTimeout(() => setCopied(false), 2600);
+  };
+
+  const copyLocation = async () => {
+    try {
+      await navigator.clipboard.writeText(locationUrl);
+    } catch {
+      const field = document.createElement("textarea");
+      field.value = locationUrl;
+      field.setAttribute("readonly", "true");
+      field.style.position = "absolute";
+      field.style.left = "-9999px";
+      document.body.appendChild(field);
+      field.select();
+      document.execCommand("copy");
+      document.body.removeChild(field);
+    }
+    setCopiedLocation(true);
+    window.setTimeout(() => setCopiedLocation(false), 2600);
   };
 
   const downloadQrCard = async () => {
@@ -146,12 +168,12 @@ export function Share() {
 
       ctx.fillStyle = "#80613a";
       ctx.font = '400 25px "Jost", sans-serif';
-      drawTracked(ctx, "SCAN TO OPEN OUR INVITATION", 600, 1360, 7);
+      drawTracked(ctx, "SCAN FOR LOCATION & INVITATION", 600, 1360, 6);
 
       ctx.fillStyle = "#74695e";
       ctx.font = '300 22px "Jost", sans-serif';
       ctx.textAlign = "center";
-      ctx.fillText(inviteLabel, 600, 1405);
+      ctx.fillText(event ? event.venueName : inviteLabel, 600, 1405);
 
       ctx.fillStyle = "#332c26";
       ctx.font = 'italic 400 34px "Cormorant Garamond", Georgia, serif';
@@ -192,8 +214,8 @@ export function Share() {
             </h2>
             <Flourish className="mt-5 h-7 w-40 text-gold/60" />
             <p className="mt-5 max-w-md text-[0.94rem] leading-[1.85] text-muted">
-              If someone you love has not received the invitation, send it their way. A WhatsApp
-              message with the link is the simplest way to include them.
+              Share the invitation, or send the venue location so your loved ones can find their way
+              to the celebration easily.
             </p>
 
             <div className="mt-7 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
@@ -208,8 +230,13 @@ export function Share() {
               </a>
               <button type="button" onClick={copy} className="btn btn-outline">
                 {copied ? <CheckIcon width={15} height={15} /> : <CopyIcon width={15} height={15} />}
-                {copied ? "Link copied" : "Copy link"}
+                {copied ? "Link copied" : "Copy invitation link"}
               </button>
+              <a href={locationUrl} target="_blank" rel="noopener noreferrer" className="btn btn-soft">
+                <MapPin width={15} height={15} />
+                Open location
+                <ArrowUpRight width={13} height={13} />
+              </a>
               {nativeAvailable && (
                 <button type="button" onClick={() => void nativeShare()} className="btn btn-soft">
                   <ShareIcon width={15} height={15} />
@@ -218,26 +245,40 @@ export function Share() {
               )}
             </div>
 
-            <div className="mt-5 flex items-center gap-2 border border-gold/20 bg-paper/40 px-3 py-2.5">
-              <span className="min-w-0 flex-1 truncate text-[0.7rem] tracking-wide text-muted">
-                {inviteLabel}
-              </span>
-              <button
-                type="button"
-                onClick={copy}
-                className="shrink-0 text-[0.58rem] uppercase tracking-[0.18em] text-goldink transition-colors hover:text-ink"
-              >
-                Copy
-              </button>
+            <div className="mt-5 space-y-2">
+              <div className="flex items-center gap-2 border border-gold/20 bg-paper/40 px-3 py-2.5">
+                <span className="min-w-0 flex-1 truncate text-[0.7rem] tracking-wide text-muted">
+                  {inviteLabel}
+                </span>
+                <button
+                  type="button"
+                  onClick={copy}
+                  className="shrink-0 text-[0.58rem] uppercase tracking-[0.18em] text-goldink transition-colors hover:text-ink"
+                >
+                  Copy
+                </button>
+              </div>
+              <div className="flex items-center gap-2 border border-gold/20 bg-paper/40 px-3 py-2.5">
+                <span className="min-w-0 flex-1 truncate text-[0.7rem] tracking-wide text-muted">
+                  {locationUrl}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => void copyLocation()}
+                  className="shrink-0 text-[0.58rem] uppercase tracking-[0.18em] text-goldink transition-colors hover:text-ink"
+                >
+                  {copiedLocation ? "Copied" : "Copy"}
+                </button>
+              </div>
             </div>
             <p className="sr-only" aria-live="polite">
-              {copied ? "Invitation link copied to clipboard." : ""}
+              {copied ? "Invitation link copied to clipboard." : copiedLocation ? "Location link copied to clipboard." : ""}
             </p>
 
             <div className="mt-6 flex items-start gap-2.5 text-[0.7rem] leading-relaxed text-muted/80">
               <DownloadIcon className="mt-0.5 h-4 w-4 shrink-0 text-goldink" />
               <p>
-                Download a print-ready QR card for your invitation envelope or wedding stationery.
+                Download a print-ready QR card. The QR opens the venue location for easy directions.
               </p>
             </div>
           </Reveal>
@@ -247,15 +288,15 @@ export function Share() {
               <div className="flex items-center justify-center gap-2.5">
                 <Monogram size="sm" className="!h-8 !w-8 !text-[0.58rem]" />
                 <span className="text-[0.48rem] uppercase tracking-[0.22em] text-goldink">
-                  Scan to open
+                  Scan for location
                 </span>
               </div>
               <div className="mx-auto mt-4 flex aspect-square w-full items-center justify-center border border-gold/15 bg-[#fdfbf6] p-2">
                 {qr ? (
-                  <img src={qr} alt={`QR code linking to the wedding invitation at ${inviteLabel}`} width={560} height={560} className="h-full w-full" />
+                  <img src={qr} alt={`QR code for the reception location of ${first} and ${second}`} width={560} height={560} className="h-full w-full" />
                 ) : qrFailed ? (
                   <p className="px-4 text-[0.7rem] leading-relaxed text-muted">
-                    QR unavailable. Use the link to share.
+                    QR unavailable. Use the location link below.
                   </p>
                 ) : (
                   <span className="h-7 w-7 animate-spin rounded-full border border-gold/30 border-t-gold" aria-label="Generating QR code" />
@@ -279,7 +320,7 @@ export function Share() {
               Download QR card
             </button>
             <p className="mt-3 max-w-[250px] text-center text-[0.6rem] leading-relaxed text-muted/60">
-              A4 print-ready PNG · includes our names, date and invitation link
+              A4 print-ready PNG · includes our names, date and venue location QR
             </p>
           </Reveal>
         </div>

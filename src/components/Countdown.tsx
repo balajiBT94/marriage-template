@@ -43,7 +43,7 @@ export function Countdown() {
             id="countdown-title"
             className="mt-4 font-serif text-[clamp(2.3rem,6vw,3.8rem)] leading-tight text-paper"
           >
-            {countdown.isPast ? "Today is the day" : "Until we say I do"}
+            {countdown.isPast ? "Today is the day" : "Counting down to the celebration"}
           </h2>
           <Flourish className="mx-auto mt-5 h-7 w-40 text-gold-soft/70" />
 

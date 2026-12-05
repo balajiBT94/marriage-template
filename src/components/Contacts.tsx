@@ -65,7 +65,7 @@ export function Contacts() {
             <div className="flex flex-col items-center justify-between gap-5 border-y border-gold/20 py-7 text-center sm:flex-row sm:text-left">
               <div>
                 <p className="text-[0.55rem] uppercase tracking-[0.24em] text-goldink">
-                  The celebrations
+                  The reception
                 </p>
                 <p className="mt-1.5 font-serif text-[1.25rem] text-ink">{wedding.wedding.venue}</p>
                 <p className="mt-1 text-[0.78rem] text-muted">

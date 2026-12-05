@@ -66,7 +66,10 @@ export function formatTimeRange(startISO: string, endISO: string): string {
 }
 
 /** Google Maps directions deep link. */
-export function mapsDirectionsUrl(event: Pick<WeddingEvent, "mapQuery" | "venueName" | "addressLines">): string {
+export function mapsDirectionsUrl(
+  event: Pick<WeddingEvent, "mapQuery" | "mapUrl" | "venueName" | "addressLines">,
+): string {
+  if (event.mapUrl) return event.mapUrl;
   const destination = event.mapQuery || [event.venueName, ...event.addressLines].join(", ");
   return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destination)}`;
 }

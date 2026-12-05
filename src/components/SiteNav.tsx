@@ -6,9 +6,10 @@ import { BotanicalCorner, Flourish } from "./Ornaments";
 
 const links = [
   { href: "#invitation", label: "Invitation" },
-  { href: "#celebrations", label: "Celebrations" },
+  { href: "#celebrations", label: "Reception" },
   { href: "#gallery", label: "Gallery" },
   { href: "#share", label: "Share" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export function SiteNav() {
@@ -92,11 +93,11 @@ export function SiteNav() {
           </nav>
 
           <div className="flex items-center gap-2 sm:gap-4">
-            <a href="#rsvp" className="btn btn-primary hidden !min-h-[2.55rem] !px-5 !text-[0.62rem] sm:inline-flex">
-              RSVP
+            <a href="#celebrations" className="btn btn-primary hidden !min-h-[2.55rem] !px-5 !text-[0.62rem] sm:inline-flex">
+              Venue
             </a>
-            <a href="#rsvp" className="btn btn-primary !min-h-[2.5rem] !px-4 !text-[0.58rem] sm:hidden">
-              RSVP
+            <a href="#celebrations" className="btn btn-primary !min-h-[2.5rem] !px-4 !text-[0.58rem] sm:hidden">
+              Venue
             </a>
             <button
               type="button"
@@ -160,7 +161,7 @@ export function SiteNav() {
                 {wedding.couple.groom.firstName}
               </p>
               <Flourish className="mb-4 h-6 w-32 text-gold/60" />
-              {[...links, { href: "#rsvp", label: "RSVP" }].map((link, index) => (
+              {links.map((link, index) => (
                 <motion.a
                   key={link.href}
                   href={link.href}
@@ -174,11 +175,11 @@ export function SiteNav() {
                 </motion.a>
               ))}
               <a
-                href="#rsvp"
+                href="#celebrations"
                 onClick={() => setMenuOpen(false)}
                 className="btn btn-primary mt-7"
               >
-                Respond to the invitation
+                View venue details
               </a>
               <p className="mt-8 text-[0.62rem] uppercase tracking-[0.26em] text-muted">
                 {wedding.wedding.longDate} · {wedding.wedding.city}

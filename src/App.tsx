@@ -9,7 +9,8 @@ import { Hero } from "./components/Hero";
 import { IntroGate } from "./components/IntroGate";
 import { Invitation } from "./components/Invitation";
 import { MusicToggle } from "./components/MusicToggle";
-import { Rsvp } from "./components/Rsvp";
+// RSVP moved to open items for now.
+// import { Rsvp } from "./components/Rsvp";
 import { Share } from "./components/Share";
 import { SiteNav } from "./components/SiteNav";
 
@@ -57,7 +58,7 @@ export default function App() {
         <Countdown />
         <Events />
         <Gallery />
-        <Rsvp />
+        {/* RSVP moved to open items for now. */}
         <Share />
         <Contacts />
       </main>

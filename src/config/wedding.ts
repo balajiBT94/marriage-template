@@ -22,119 +22,77 @@ export const wedding: WeddingConfig = {
   couple: {
     order: "bride-first",
     welcome:
-      "Two hearts, two families, and a lifetime of togetherness. We would love for you to be part of our beginning.",
+      "With warm hearts and great joy, we invite you to celebrate this special evening with us.",
     bride: {
       firstName: "Abinaya",
-      fullName: "Abinaya",
+      fullName: "Selvi.Abinaya",
       role: "bride",
-      parents: "Daughter of Mr. S. Raghavan & Mrs. Lakshmi Raghavan",
-      note: "Chennai",
+      parents: "Daughter of Thiru. V. Thirunavukkarasu & Tmt. Gomathi",
+      note: "",
     },
     groom: {
       firstName: "Mukesh",
-      fullName: "Mukesh",
+      fullName: "Thiru.Mukesh",
       role: "groom",
-      parents: "Son of Mr. R. Viswanathan & Mrs. Meenakshi Viswanathan",
-      note: "Chennai",
+      parents: "Son of Thiru. ChandraSekar & Tmt. Amutha",
+      note: "",
     },
   },
 
   families: {
-    brideFamily: "The Raghavan Family",
-    groomFamily: "The Viswanathan Family",
-    jointLine: "Together with the Raghavan and Viswanathan families",
+    brideFamily: "Bride's family",
+    groomFamily: "Groom's family",
+    jointLine: "Together with our families",
   },
 
   wedding: {
-    dateISO: "2027-02-12T09:30:00+05:30",
-    dateLabel: "Friday, 12 February 2027",
+    dateISO: "2027-03-12T19:00:00+05:30",
+    dateLabel: "Friday, 12 March 2027",
     weekday: "Friday",
-    longDate: "12 February 2027",
-    timeLabel: "9:30 AM",
+    longDate: "12 March 2027",
+    timeLabel: "7:00 PM onwards",
     timezone: "Asia/Kolkata",
-    city: "Chennai",
+    city: "Bangalore",
     country: "India",
-    venue: "The Amrita Mandapam, Aranya Garden Estate",
+    venue: "Sri Subrahmanya Swamy Temple",
     afterMessage:
-      "We are married! Thank you for the love, prayers and blessings that brought us here. Our forever begins today.",
+      "Thank you for celebrating with us. Your love and blessings mean the world to us.",
   },
 
   invitation: {
     tamilBlessing: "வாழ்க வளமுடன்",
     blessing: "With the blessings of our elders and the grace of the Almighty",
     eyebrow: "The pleasure of your company is requested",
-    headline: "at the celebration of our wedding",
+    headline: "at the reception of",
     body: [
-      "Two families, one celebration. We would be honoured to have you beside us as we exchange garlands, speak our vows, and begin a lifetime together.",
-      "Please join us for the muhurtham and the celebrations that follow — for your presence, prayers and blessings are the greatest gift we could receive.",
+      "With the blessings of our families, we joyfully invite you to join us for an evening of celebration.",
+      "Your presence and good wishes will make the occasion truly special.",
     ],
     closing: "With love and gratitude,",
-    rsvpBy: "Kindly respond by 20 January 2027",
+    rsvpBy: "We look forward to celebrating with you",
   },
 
   events: [
-    {
-      id: "engagement",
-      name: "Engagement",
-      subtitle: "A beginning, surrounded by family",
-      description:
-        "An evening of music, laughter and blessings as our families come together to celebrate our engagement.",
-      startISO: "2027-02-11T18:30:00+05:30",
-      endISO: "2027-02-11T22:00:00+05:30",
-      timeLabel: "6:30 PM onwards",
-      venueName: "The Garden Pavilion",
-      addressLines: [
-        "Aranya Garden Estate",
-        "1 Shoreline Road, Injambakkam",
-        "Chennai 600115",
-      ],
-      mapQuery: "Aranya Garden Estate, Injambakkam, Chennai",
-      image: "/images/gallery/gallery-01-jasmine.webp",
-      imageAlt: "Illustrated jasmine garlands in blush and gold",
-      dressCode: "Indian festive — pastels and florals",
-      note: "Dinner will be served.",
-    },
-    {
-      id: "wedding",
-      name: "Wedding & Muhurtham",
-      subtitle: "The day we say yes to forever",
-      description:
-        "The sacred ceremony, followed by lunch with both families. The muhurtham is at 9:30 AM; please arrive a little early to be seated.",
-      startISO: "2027-02-12T07:00:00+05:30",
-      endISO: "2027-02-12T13:00:00+05:30",
-      timeLabel: "Muhurtham at 9:30 AM",
-      venueName: "The Amrita Mandapam",
-      addressLines: [
-        "Aranya Garden Estate",
-        "1 Shoreline Road, Injambakkam",
-        "Chennai 600115",
-      ],
-      mapQuery: "Aranya Garden Estate, Injambakkam, Chennai",
-      image: "/images/gallery/gallery-02-mandap.webp",
-      imageAlt: "Illustrated mandap with florals and brass lamps",
-      dressCode: "Traditional Indian",
-      note: "Breakfast and a traditional sadhya lunch will be served.",
-    },
     {
       id: "reception",
       name: "Reception",
       subtitle: "An evening of celebration",
       description:
-        "Join us for cocktails, dinner and dancing as we celebrate the newlyweds under the stars.",
-      startISO: "2027-02-13T19:00:00+05:30",
-      endISO: "2027-02-13T23:00:00+05:30",
+        "Join us as we celebrate together with family and friends. We would be delighted to have you with us.",
+      startISO: "2027-03-12T19:00:00+05:30",
+      endISO: "2027-03-12T22:00:00+05:30",
       timeLabel: "7:00 PM onwards",
-      venueName: "The Cascade Ballroom",
+      venueName: "Sri Subrahmanya Swamy Temple",
       addressLines: [
-        "The Meridian Grand",
-        "12 Cathedral Road",
-        "Chennai 600086",
+        "Old Madras Road, Halasuru",
+        "Bangalore - 560008",
       ],
-      mapQuery: "The Meridian Grand, Cathedral Road, Chennai",
+      mapQuery: "Sri Subrahmanya Swamy Temple, Old Madras Road, Halasuru, Bangalore 560008",
+      mapUrl: "https://maps.app.goo.gl/FHniUBVLeEzKVVNx8",
       image: "/images/gallery/gallery-06-forever.webp",
       imageAlt: "Illustrated arches and florals at golden hour",
-      dressCode: "Cocktail / festive evening",
-      note: "Dinner and live music.",
+      dressCode: "Traditional / festive",
+      note: "Dinner will be served.",
     },
   ],
 
@@ -142,7 +100,7 @@ export const wedding: WeddingConfig = {
     eyebrow: "A few favourite moments",
     title: "Our story, in pictures",
     intro:
-      "From the first hello to the promise of forever — a few frames from our journey together.",
+      "A few frames from our journey together.",
     photos: [
       {
         src: "/images/gallery/gallery-01-jasmine.webp",
@@ -157,7 +115,7 @@ export const wedding: WeddingConfig = {
       {
         src: "/images/gallery/gallery-02-mandap.webp",
         alt: "Illustrated wedding mandap with pastel flowers and brass lamps",
-        caption: "Under the mandap",
+        caption: "A beautiful beginning",
         orientation: "landscape",
         width: 1500,
         height: 1100,
@@ -177,7 +135,7 @@ export const wedding: WeddingConfig = {
       {
         src: "/images/gallery/gallery-04-courtyard.webp",
         alt: "Illustrated heritage courtyard with arches and potted palms",
-        caption: "The courtyard where we said yes",
+        caption: "Moments to cherish",
         orientation: "portrait",
         width: 1200,
         height: 1500,
@@ -213,8 +171,8 @@ export const wedding: WeddingConfig = {
     title: "Kindly respond",
     intro:
       "Your presence would mean the world to us. Please let us know if you can celebrate with us, and how many are in your party.",
-    deadlineLabel: "20 January 2027",
-    deadlineISO: "2027-01-20T23:59:59+05:30",
+    deadlineLabel: "5 March 2027",
+    deadlineISO: "2027-03-05T23:59:59+05:30",
     maxAttendees: 10,
     askForPhone: true,
     messagePlaceholder:
@@ -224,45 +182,35 @@ export const wedding: WeddingConfig = {
   contacts: [
     {
       label: "Bride's family",
-      name: "Raghavan family",
-      phone: "+919840000000",
-      phoneDisplay: "+91 98400 00000",
-      note: "For invitations and travel",
+      name: "Bride's family",
+      phone: "+919790754897",
+      phoneDisplay: "+91 97907 54897",
+      note: "For any assistance",
     },
     {
       label: "Groom's family",
-      name: "Viswanathan family",
-      phone: "+919840000001",
-      phoneDisplay: "+91 98400 00001",
-      note: "For local arrangements",
-    },
-    {
-      label: "Wedding coordinator",
-      name: "Meera Krishnan",
-      phone: "+919840000002",
-      phoneDisplay: "+91 98400 00002",
-      note: "For anything at all",
+      name: "Groom's family",
+      phone: "+919742887790",
+      phoneDisplay: "+91 97428 87790",
+      note: "For any assistance",
     },
   ],
 
   share: {
     message:
-      "We warmly invite you to celebrate this special occasion with us — the wedding of Abinaya & Mukesh on 12 February 2027 in Chennai. Please find our wedding invitation here: {url}",
+      "We warmly invite you to celebrate the reception of Selvi.Abinaya & Thiru.Mukesh on 12 March 2027 (Friday, 7:00 PM onwards) at Sri Subrahmanya Swamy Temple, Halasuru, Bangalore. Invitation: {url}",
   },
 
   seo: {
-    title: "Abinaya & Mukesh — A Wedding Invitation · 12 February 2027",
+    title: "Abinaya & Mukesh — Reception Invitation · 12 March 2027",
     description:
-      "Abinaya & Mukesh are getting married on 12 February 2027 in Chennai. View our invitation, the celebrations, photographs and RSVP.",
+      "Selvi.Abinaya & Thiru.Mukesh invite you to their reception on 12 March 2027 at Sri Subrahmanya Swamy Temple, Halasuru, Bangalore.",
     siteUrl: "",
     ogImage: "/images/og-image.jpg",
     themeColor: "#f8f3ea",
     locale: "en_IN",
   },
-
   theme: {
-    monogram: "A & M",
-    hashtag: "#AbinayaWedsMukesh",
     palette: {
       cream: "#f8f3ea",
       paper: "#fdfbf6",
@@ -270,19 +218,19 @@ export const wedding: WeddingConfig = {
       muted: "#6b6055",
       sage: "#5f7058",
       sageLight: "#dfe5d9",
-      blush: "#d9aaa0",
-      blushLight: "#f2e0da",
+      blush: "#d8c2b4",
+      blushLight: "#efe5dc",
       gold: "#b08b52",
-      goldSoft: "#d8bf92",
-      champagne: "#ecdec8",
+      goldSoft: "#dcc9a4",
+      champagne: "#ece3d2",
     },
     music: {
       enabled: false,
       src: "",
-      title: "An instrumental interlude",
+      title: "Instrumental",
       volume: 0.35,
     },
+    monogram: "A & M",
+    hashtag: "#AbinayaWedsMukesh",
   },
 };
-
-export default wedding;

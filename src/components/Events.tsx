@@ -152,7 +152,7 @@ export function Events() {
               eyebrow="Save the date"
               title={
                 <span id="celebrations-title">
-                  The celebrations
+                  The celebration
                 </span>
               }
               align="left"
