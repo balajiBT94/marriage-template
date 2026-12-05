@@ -98,7 +98,7 @@ export function Hero() {
 
         {/* Portrait arch */}
         <motion.div
-          className="relative mx-auto w-[min(64vw,292px)] lg:col-span-5 lg:w-full lg:max-w-[400px]"
+          className="relative mx-auto w-[min(76vw,360px)] sm:w-[min(68vw,400px)] lg:col-span-5 lg:w-full lg:max-w-[480px]"
           initial={reduce ? false : { opacity: 0, y: 28 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.15, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
@@ -114,7 +114,7 @@ export function Hero() {
                 height={1552}
                 fetchPriority="high"
                 decoding="async"
-                className="aspect-[4/5] w-full object-cover"
+                className="aspect-[4/5] w-full object-cover object-center"
                 style={{ objectPosition: "center center" }}
               />
               <div
