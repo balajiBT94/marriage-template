@@ -111,11 +111,11 @@ export function Hero() {
                 src={asset("/images/hero.webp")}
                 alt="Abinaya and Mukesh"
                 width={1600}
-                height={1067}
+                height={1552}
                 fetchPriority="high"
                 decoding="async"
                 className="aspect-[4/5] w-full object-cover"
-                style={{ objectPosition: "42% 18%" }}
+                style={{ objectPosition: "center center" }}
               />
               <div
                 aria-hidden="true"
