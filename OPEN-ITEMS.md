@@ -2,7 +2,7 @@
 
 Last updated: 5 December 2026
 Project: Abinaya & Mukesh digital wedding invitation
-Repository: https://github.com/balajivthi/marriage-template
+Repository: https://github.com/balajiBT94/marriage-template
 Pushed to `main`: 5 December 2026 (initial commit `167b923`; live deploy from
 `3367cbd`). Full handover brief: [`PROJECT-CONTEXT.md`](PROJECT-CONTEXT.md).
 
@@ -22,7 +22,7 @@ and the order in which to tackle the rest.
 - The React invitation site is complete and runs locally.
 - `npm run typecheck` passes.
 - `npm run build` passes, including a GitHub Pages base-path build.
-- **GitHub Pages is live:** https://balajivthi.github.io/marriage-template/
+- **GitHub Pages is live:** https://balajiBT94.github.io/marriage-template/
   (deploys automatically on push to `main` via GitHub Actions).
 - The project has **not** been tested against a real Google Apps Script
   endpoint, so RSVP is not live.
@@ -58,7 +58,7 @@ Pages is enabled with **Source: GitHub Actions** and the repository is public.
 No folder needs to be selected: the workflow builds the site and uploads
 `dist/`.
 
-- Live URL: https://balajivthi.github.io/marriage-template/
+- Live URL: https://balajiBT94.github.io/marriage-template/
 - Workflow: `.github/workflows/deploy.yml`, runs automatically on every push to
   `main`, and can be started manually from **Actions → Deploy to GitHub Pages →
   Run workflow**.

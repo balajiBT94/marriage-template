@@ -8,8 +8,8 @@ what was verified, what is still fake, and what must not be claimed.
 |---|---|
 | **Project** | Abinaya & Mukesh — digital wedding invitation |
 | **Status** | Live on GitHub Pages, RSVP still in demo mode |
-| **Repo** | https://github.com/balajivthi/marriage-template (**public**) |
-| **Live site** | https://balajivthi.github.io/marriage-template/ |
+| **Repo** | https://github.com/balajiBT94/marriage-template (**public**) |
+| **Live site** | https://balajiBT94.github.io/marriage-template/ |
 | **Branch** | `main` |
 | **Last commit at handover** | `3367cbd` — Record successful GitHub Pages deployment |
 | **Handover date** | 5 December 2026 |
@@ -69,7 +69,7 @@ These are the traps that caused problems already. Do not repeat them.
 - GitHub Pages deploys successfully from GitHub Actions.
 - Deployed HTML verified over HTTPS: `200`, title
   `Abinaya & Mukesh — A Wedding Invitation · 12 February 2027`, canonical
-  `https://balajivthi.github.io/marriage-template/`, OG image resolves, asset
+  `https://balajiBT94.github.io/marriage-template/`, OG image resolves, asset
   URLs carry `/marriage-template/`.
 - Full Playwright guest journey passes against the **local mock** RSVP endpoint:
   landing → all sections → mobile menu → gallery lightbox (arrows + Escape) →
@@ -326,7 +326,7 @@ npm run verify              # typecheck + build
 Local env for a production-like build:
 
 ```bash
-VITE_SITE_URL=https://balajivthi.github.io/marriage-template \
+VITE_SITE_URL=https://balajiBT94.github.io/marriage-template \
 VITE_BASE_PATH=/marriage-template/ \
 npm run build
 ```
@@ -381,7 +381,7 @@ Detailed checklist: [`OPEN-ITEMS.md`](OPEN-ITEMS.md).
 Paste this as the first message:
 
 > Read `PROJECT-CONTEXT.md` and `OPEN-ITEMS.md` in this repository first. The
-> site is live at https://balajivthi.github.io/marriage-template/ but RSVP is
+> site is live at https://balajiBT94.github.io/marriage-template/ but RSVP is
 > still in demo mode. Today I want to: **<your task>**. Do not claim the real
 > Google Apps Script RSVP has been tested unless we actually deploy and test it.
 
@@ -396,7 +396,7 @@ npm run dev
 
 Useful facts for the new session:
 
-- Remote: `origin` → `https://github.com/balajivthi/marriage-template.git`,
+- Remote: `origin` → `https://github.com/balajiBT94/marriage-template.git`,
   branch `main`, deploys automatically on push.
 - The repo is public; `git push` works through the machine's credential helper.
   No token is stored in the project.
