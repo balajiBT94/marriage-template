@@ -3,6 +3,7 @@
 Last updated: 5 December 2026
 Project: Abinaya & Mukesh digital wedding invitation
 Repository: https://github.com/balajivthi/marriage-template
+Pushed to `main`: 5 December 2026 (`167b923` initial commit)
 
 This file is the handover note for the next working session. It records what is
 finished, what is intentionally placeholders, what could not be verified, and
@@ -50,13 +51,18 @@ the order in which to tackle the rest.
 
 ### 2. GitHub Pages has not been verified
 
+- The repository is **private** as of the initial push. GitHub Pages for a
+  private repository requires a paid GitHub plan (Pro/Team/Enterprise). If the
+  account is on the free plan, either make this repository public or host the
+  build on another free static host. The source contains no secrets, so making
+  it public is safe; the RSVP endpoint is public by design anyway.
+- [ ] Confirm the repository visibility and GitHub plan allow Pages.
 - [ ] Enable **Settings → Pages → Source: GitHub Actions**.
 - [ ] Confirm the first **Deploy to GitHub Pages** workflow succeeds.
 - [ ] Open the deployed URL on a phone and repeat the manual checklist in
       [`README.md`](README.md#manual-checklist-before-sharing).
-- [ ] Confirm no `/abi-marriage/`-style stale base path remains. The workflow
-      reads `base_path` from `actions/configure-pages`, so it should adapt to
-      whatever the repository is called.
+- [ ] Confirm the base path matches `/marriage-template/` (the workflow reads
+      it automatically from `actions/configure-pages`).
 - [ ] Check the deployed canonical/Open Graph URLs use the real Pages origin,
       not `example.com`.
 

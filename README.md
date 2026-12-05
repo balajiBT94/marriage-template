@@ -88,10 +88,10 @@ Copy [`.env.example`](.env.example) to `.env.local`:
 VITE_RSVP_ENDPOINT=https://script.google.com/macros/s/AKfycb…/exec
 
 # Used for canonical URLs, Open Graph and QR/share links.
-VITE_SITE_URL=https://your-name.github.io/abinaya-marriage
+VITE_SITE_URL=https://your-name.github.io/marriage-template
 
 # Only needed outside GitHub Actions.
-# VITE_BASE_PATH=/abinaya-marriage/
+# VITE_BASE_PATH=/marriage-template/
 ```
 
 `VITE_RSVP_ENDPOINT` is baked into the public JavaScript. That is expected: it
@@ -205,7 +205,7 @@ The workflow
 
 - installs with `npm ci`
 - reads `base_url` and `base_path` from `actions/configure-pages`
-- builds with the correct project-site base path (e.g. `/abinaya-marriage/`)
+- builds with the correct project-site base path (e.g. `/marriage-template/`)
 - publishes `dist/` through GitHub Pages
 
 No localhost URLs are used in production: `VITE_SITE_URL` is set from the Pages
@@ -220,8 +220,8 @@ domain's canonical URL). Keep the path empty for a root domain.
 ### Manual deploy (no Actions)
 
 ```bash
-VITE_BASE_PATH=/abinaya-marriage/ \
-VITE_SITE_URL=https://your-name.github.io/abinaya-marriage \
+VITE_BASE_PATH=/marriage-template/ \
+VITE_SITE_URL=https://your-name.github.io/marriage-template \
 npm run build
 # publish dist/ with your preferred tool
 ```

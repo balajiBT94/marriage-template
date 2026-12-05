@@ -25,7 +25,7 @@ const payload = {
   attendees: 2,
   message: "Automated production test. Please delete this row.",
   submittedAt: new Date().toISOString(),
-  inviteUrl: "https://example.github.io/abinaya-marriage/",
+  inviteUrl: "https://example.github.io/marriage-template/",
   website: "",
   elapsedMs: 7000,
 };
