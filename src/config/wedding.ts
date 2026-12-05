@@ -52,9 +52,9 @@ export const wedding: WeddingConfig = {
     longDate: "12 March 2027",
     timeLabel: "7:00 PM onwards",
     timezone: "Asia/Kolkata",
-    city: "Bangalore",
+    city: "Bengaluru",
     country: "India",
-    venue: "Sri Subrahmanya Swamy Temple",
+    venue: "Sri Subramanya Swamy Kalyana Mantapa",
     afterMessage:
       "Thank you for celebrating with us. Your love and blessings mean the world to us.",
   },
@@ -82,13 +82,13 @@ export const wedding: WeddingConfig = {
       startISO: "2027-03-12T19:00:00+05:30",
       endISO: "2027-03-12T22:00:00+05:30",
       timeLabel: "7:00 PM onwards",
-      venueName: "Sri Subrahmanya Swamy Temple",
+      venueName: "Sri Subramanya Swamy Kalyana Mantapa",
       addressLines: [
-        "Old Madras Road, Halasuru",
-        "Bangalore - 560008",
+        "Halasuru, Lingayana Palya, Jogupalya",
+        "Bengaluru, Karnataka 560008",
       ],
-      mapQuery: "Sri Subrahmanya Swamy Temple, Old Madras Road, Halasuru, Bangalore 560008",
-      mapUrl: "https://maps.app.goo.gl/FHniUBVLeEzKVVNx8",
+      mapQuery: "Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Lingayana Palya, Jogupalya, Bengaluru, Karnataka 560008",
+      mapUrl: "https://maps.app.goo.gl/yWbwiyVEKntPJJ8z8",
       image: "/images/gallery/gallery-06-forever.webp",
       imageAlt: "Illustrated arches and florals at golden hour",
       dressCode: "Traditional / festive",
@@ -198,13 +198,13 @@ export const wedding: WeddingConfig = {
 
   share: {
     message:
-      "We warmly invite you to celebrate the reception of Selvi.Abinaya & Thiru.Mukesh on 12 March 2027 (Friday, 7:00 PM onwards) at Sri Subrahmanya Swamy Temple, Halasuru, Bangalore. Invitation: {url}",
+      "We warmly invite you to celebrate the reception of Selvi.Abinaya & Thiru.Mukesh on 12 March 2027 (Friday, 7:00 PM onwards) at Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru. Invitation: {url}",
   },
 
   seo: {
     title: "Abinaya & Mukesh — Reception Invitation · 12 March 2027",
     description:
-      "Selvi.Abinaya & Thiru.Mukesh invite you to their reception on 12 March 2027 at Sri Subrahmanya Swamy Temple, Halasuru, Bangalore.",
+      "Selvi.Abinaya & Thiru.Mukesh invite you to their reception on 12 March 2027 at Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru.",
     siteUrl: "",
     ogImage: "/images/og-image.jpg",
     themeColor: "#f8f3ea",

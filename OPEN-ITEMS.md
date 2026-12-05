@@ -26,7 +26,7 @@ and the order in which to tackle the rest.
   (deploys automatically on push to `main` via GitHub Actions).
 - The project has **not** been tested against a real Google Apps Script
   endpoint, so RSVP is not live.
-- **This pass (reception-only update):** names updated to `Selvi.Abinaya` / `Thiru.Mukesh`; reception-only content (engagement/wedding/muhurtham removed); venue/location updated to Sri Subrahmanya Swamy Temple, Halasuru, Bangalore with Google Maps directions link; QR card now points to the venue location (and location link/copy added); contacts updated; intro now opens on tap or scroll (smooth transition). RSVP section is hidden/moved to open items.
+- **This pass (reception-only update):** names updated to `Selvi.Abinaya` / `Thiru.Mukesh`; reception-only content (engagement/wedding/muhurtham removed); venue/location updated to Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru with Google Maps directions link; QR card now points to the venue location (and location link/copy added); contacts updated; intro now opens on tap or scroll (smooth transition). RSVP section is hidden/moved to open items.
 
 ---
 
@@ -81,8 +81,8 @@ Updated in this pass:
 - [x] Couple names/salutations: Selvi.Abinaya & Thiru.Mukesh.
 - [x] Reception-only invite (engagement/wedding/muhurtham removed).
 - [x] Reception date/time: Friday, 12 March 2027, 7:00 PM onwards (IST).
-- [x] Venue/address: Sri Subrahmanya Swamy Temple, Old Madras Road, Halasuru, Bangalore - 560008.
-- [x] Directions link: https://maps.app.goo.gl/FHniUBVLeEzKVVNx8 (used for directions + QR).
+- [x] Venue/address: Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Lingayana Palya, Jogupalya, Bengaluru, Karnataka 560008.
+- [x] Directions link: https://maps.app.goo.gl/yWbwiyVEKntPJJ8z8 (used for directions + QR).
 - [x] Parent names updated; contacts updated (Bride's family 9790754897, Groom's family 9742887790).
 - [x] Intro opens on tap or scroll.
 
