@@ -6,20 +6,16 @@ what was verified, what is still fake, and what must not be claimed.
 
 | | |
 |---|---|
-| **Project** | Abinaya & Mukesh — digital wedding invitation |
-| **Status** | Live on GitHub Pages, RSVP still in demo mode |
+| **Project** | Abinaya & Mukesh — digital wedding invitation (reception-only) |
+| **Status** | Live on GitHub Pages (new repo/username); RSVP hidden and not connected to real backend |
 | **Repo** | https://github.com/balajiBT94/marriage-template (**public**) |
 | **Live site** | https://balajiBT94.github.io/marriage-template/ |
 | **Branch** | `main` |
-| **Last commit at handover** | `3367cbd` — Record successful GitHub Pages deployment |
+| **Last commit at handover** | `6514ed7` — Increase hero image frame size |
 | **Handover date** | 5 December 2026 |
 | **Local path** | `/Users/aswinipula/Abi-marriage` |
-| **Deployed build** | Workflow run `47469830429` (success), commit `3367cbd` |
 
-> **One-line truth:** the invitation site is finished, deployed and publicly
-> reachable; the RSVP backend is fully written but has never touched a real
-> Google account, so the live form currently saves responses only in the
-> guest's browser.
+> **One-line truth:** the reception invitation is live on the new GitHub Pages URL with real names/details/photos; the RSVP backend code exists but has never been connected to/tested with a real Google Sheet/Apps Script, and the RSVP UI is currently hidden.
 
 ---
 
@@ -48,8 +44,10 @@ These are the traps that caused problems already. Do not repeat them.
    `VITE_RSVP_ENDPOINT=http://127.0.0.1:8787` and
    `VITE_SITE_URL=http://127.0.0.1:4173`. Always rebuild through the workflow or
    with real production env values.
-3. **All wedding content is fictional.** Names beyond the couple, dates, venues,
-   parents, phone numbers, map addresses and photographs are placeholders.
+3. **Reception content is now real (verify before sharing widely).** Names,
+   reception date/time, venue/address/map link, contacts, and selected engagement
+   photos have been updated. Remaining placeholders: some gallery captions/alt text may need polish,
+   OG/SEO copy may need review, and RSVP is not enabled.
 4. **The repository is public.** It contains no secrets. Never commit `.env`,
    real phone numbers you would not publish, or the Sheet ID if the family wants
    it private (the Apps Script URL is public by design anyway).
@@ -61,6 +59,16 @@ These are the traps that caused problems already. Do not repeat them.
 ---
 
 ## 3. Current state
+
+### Completed in this session (5 Dec 2026)
+- Updated invitation to **reception-only** (removed engagement/wedding/muhurtham sections); RSVP UI hidden (moved to open items).
+- Names: **Abinaya & Mukesh** (salutations removed per final request). Parents: Daughter of V. Thirunavukkarasu & Gomathi; Son of ChandraSekar & Amutha.
+- Reception details: **Friday, 12 March 2027, 7:00 PM onwards (IST)** at **Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Lingayana Palya, Jogupalya, Bengaluru, Karnataka 560008**.
+- Directions/map link: **https://maps.app.goo.gl/yWbwiyVEKntPJJ8z8** (used for directions buttons, QR card, and share/location copy).
+- Contacts: Bride's family +91 97907 54897; Groom's family +91 97428 87790.
+- Intro gate opens on tap/click or scroll/swipe with smooth transition.
+- Engagement photos added from `/Users/aswinipula/Downloads/images-abi` (DSC00794/DSC00808/DSC01101) as optimized gallery images; gallery reordered; hero replaced with pasted image and frame/position adjusted; OG image regenerated.
+- Repo moved to new username/remote: **https://github.com/balajiBT94/marriage-template.git**; Pages URL: **https://balajiBT94.github.io/marriage-template/**. Pushed commits deployed successfully via GitHub Actions.
 
 ### Working and verified
 

@@ -24,15 +24,15 @@ and the order in which to tackle the rest.
 - `npm run build` passes, including a GitHub Pages base-path build.
 - **GitHub Pages is live:** https://balajiBT94.github.io/marriage-template/
   (deploys automatically on push to `main` via GitHub Actions).
-- The project has **not** been tested against a real Google Apps Script
-  endpoint, so RSVP is not live.
+- The RSVP UI is currently hidden (moved to open items). The backend code exists
+  but has **not** been tested against a real Google Apps Script endpoint.
 - **This pass (reception-only update):** names set to `Abinaya` / `Mukesh` (salutations removed); reception-only content (engagement/wedding/muhurtham removed); venue/location updated to Sri Subramanya Swamy Kalyana Mantapa, Halasuru, Bengaluru with Google Maps directions link; QR card now points to the venue location (and location link/copy added); contacts updated; intro now opens on tap or scroll (smooth transition). RSVP section is hidden/moved to open items.
 
 ---
 
 ## Blocking / unverified items
 
-### 1. Real RSVP deployment is not set up or tested
+### 1. RSVP backend (currently hidden in UI) — not set up or tested
 
 **Why it matters:** this is the only part that can lose real guest replies.
 
